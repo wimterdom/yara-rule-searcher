@@ -1,10 +1,10 @@
 {
-  "release": "20261122",
-  "built": "2026-11-22T11:25:20Z",
-  "rules": 11853,
+  "release": "20261129",
+  "built": "2026-11-29T11:56:57Z",
+  "rules": 11855,
   "tier_counts": {
-    "core": 5078,
-    "extended": 10848,
-    "full": 11853
+    "core": 5081,
+    "extended": 10851,
+    "full": 11855
   }
 }
